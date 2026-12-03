@@ -28,7 +28,7 @@
   white-space: nowrap;
   text-decoration: none;
 }
-}
+
 
 .task-search {
   display: flex;
@@ -215,8 +215,7 @@
   }
 
   .tasks-page-header .new-task-button {
-  width: 100%;
-}
+    width: 100%;
   }
 
   .task-filter {
@@ -224,3 +223,9 @@
     font-size: 12px;
   }
 }
+
+  .task-filter {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+

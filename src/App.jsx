@@ -8,6 +8,7 @@ import {
 import MainLayout from './layouts/MainLayout';
 import Dashboard from './pages/Dashboard';
 import Tasks from './pages/Tasks';
+import CreateTask from './pages/CreateTask';
 
 import './App.css';
 
@@ -40,7 +41,7 @@ function App() {
 
           <Route
             path="tasks/new"
-            element={<PlaceholderPage title="New Task" />}
+            element={<CreateTask />}
           />
 
           <Route

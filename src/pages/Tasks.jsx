@@ -8,7 +8,7 @@ import {
 } from 'lucide-react';
 
 import TaskCard from '../components/TaskCard';
-import { tasks } from '../utils/mockData';
+import useTasks from '../context/useTasks';
 
 import '../styles/tasks.css';
 
@@ -26,6 +26,7 @@ const taskFilters = [
 ];
 
 function Tasks() {
+  const { tasks } = useTasks();
   const [search, setSearch] = useState('');
   const [activeStatus, setActiveStatus] = useState('Pending');
   const [activeFilter, setActiveFilter] = useState('');
@@ -37,7 +38,10 @@ function Tasks() {
       task.title.toLowerCase().includes(searchTerm) ||
       task.team.toLowerCase().includes(searchTerm);
 
-    const matchesStatus = task.status === activeStatus;
+    const matchesStatus =
+  activeStatus === 'Created'
+    ? task.createdByMe === true
+    : task.status === activeStatus;
 
     const matchesFilter =
       activeFilter === '' ||

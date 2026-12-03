@@ -82,3 +82,31 @@ export const teams = [
     iconColor: '#ae9160',
   },
 ];
+export const taskTeams = [
+  'Designer team',
+  'Dev Team',
+  'Dev',
+];
+
+export const employees = [
+  {
+    id: 1,
+    name: 'Employee',
+    role: 'Team Member',
+  },
+  {
+    id: 2,
+    name: 'Team Manager',
+    role: 'Manager',
+  },
+  {
+    id: 3,
+    name: 'Developer',
+    role: 'Developer',
+  },
+  {
+    id: 4,
+    name: 'Designer',
+    role: 'UI/UX Designer',
+  },
+];

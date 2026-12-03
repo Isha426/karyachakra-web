@@ -15,13 +15,16 @@ import TaskCard from '../components/TaskCard';
 
 import {
   currentUser,
-  tasks,
   teams,
 } from '../utils/mockData';
+
+import useTasks from '../context/useTasks';
 
 import '../styles/dashboard.css';
 
 function Dashboard() {
+  const { tasks } = useTasks();
+
   const now = new Date();
   const hour = now.getHours();
 

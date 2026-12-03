@@ -7,6 +7,7 @@ import {
 
 import MainLayout from './layouts/MainLayout';
 import Dashboard from './pages/Dashboard';
+import Tasks from './pages/Tasks';
 
 import './App.css';
 
@@ -29,11 +30,12 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<MainLayout />}>
+
           <Route index element={<Dashboard />} />
 
           <Route
             path="tasks"
-            element={<PlaceholderPage title="Task" />}
+            element={<Tasks />}
           />
 
           <Route
@@ -70,6 +72,7 @@ function App() {
             path="*"
             element={<PlaceholderPage title="Page Not Found" />}
           />
+
         </Route>
       </Routes>
     </BrowserRouter>

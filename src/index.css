@@ -1,0 +1,81 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #514979;
+  --primary-light: #eeebf7;
+  --gradient-purple: #a12ac9;
+  --gradient-blue: #70c8d8;
+
+  --ongoing: #00636b;
+  --completed: #ae9160;
+  --urgent: #ef5157;
+
+  --background: #f5f5f7;
+  --white: #ffffff;
+  --text-primary: #222222;
+  --text-secondary: #6b7280;
+  --border: #e5e7eb;
+
+  --sidebar-width: 240px;
+  --navbar-height: 70px;
+
+  --border-radius: 12px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: var(--background);
+  color: var(--text-primary);
+  font-size: 14px;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+::selection {
+  background: var(--primary-light);
+  color: var(--primary);
+}
